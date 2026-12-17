@@ -126,7 +126,7 @@ const Contactos = () => {
                       width={30}
                       height={35}
                     />
-                    <p>+351 91 177 93 56</p>
+                    <p>+351 21 969 3467</p>
                   </div>
                 </div>
               </div>
